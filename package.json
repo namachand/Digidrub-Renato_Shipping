@@ -1,0 +1,19 @@
+{
+  "name": "zip-shipping-carrier-app",
+  "version": "1.0.0",
+  "description": "Shopify CarrierService endpoint for ZIP-based 10% shipping",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node src/server.js",
+    "test": "echo \"No tests configured\""
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1"
+  }
+}
